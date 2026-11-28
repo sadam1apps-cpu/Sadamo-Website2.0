@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* STech Global Logo Brand Palette — Midnight Navy, Cobalt Blue & Metallic Silver */
+  --color-slate-50: #F5F8FC;
+  --color-slate-100: #EAF0F8;
+  --color-slate-200: #DCE4F0;
+  --color-slate-300: #C2CEE0;
+  --color-slate-400: #92949A;
+  --color-slate-500: #686A6F;
+  --color-slate-600: #42526B;
+  --color-slate-700: #1D4175;
+  --color-slate-800: #0C3064;
+  --color-slate-900: #042554;
+  --color-slate-950: #031634;
+
+  --color-sky-50: #EEF6FF;
+  --color-sky-100: #D9EBFF;
+  --color-sky-200: #B4D7FF;
+  --color-sky-300: #7CB9FF;
+  --color-sky-400: #4DA6FF;
+  --color-sky-500: #1E82E6;
+  --color-sky-600: #0668C5;
+  --color-sky-700: #0454A6;
+  --color-sky-800: #033F80;
+  --color-sky-900: #022D5E;
+  --color-sky-950: #011B3B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Clean horizontal touch-scroll rails on mobile & tablet */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
