@@ -39,7 +39,7 @@ const STATIC_GITHUB_PAGES: StaticPageSeo[] = [
 
 export default defineConfig(() => {
   return {
-    base: process.env.VITE_BASE_PATH || '/',
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
