@@ -163,7 +163,7 @@ export function ServicesSection({
           ref={scrollRailRef}
           className="flex gap-5 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-2 lg:grid lg:grid-cols-12 lg:gap-6 lg:overflow-visible lg:pb-0"
         >
-          {services.map((service, idx) => renderCard(service, idx, idx < 2))}
+          {services.map((service, idx) => renderCard(service, idx, false))}
         </div>
       </div>
     </section>

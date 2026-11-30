@@ -18,6 +18,7 @@ import {ExecutionAndCoverageSection} from './components/ExecutionAndCoverageSect
 import {SustainabilitySection} from './components/SustainabilitySection';
 import {ComplianceAndScheduleSection} from './components/ComplianceAndScheduleSection';
 import {Footer} from './components/Footer';
+import {InquiryChatWidget} from './components/InquiryChatWidget';
 
 export default function App() {
   const currentRoute = usePageRoute();
@@ -171,11 +172,13 @@ export default function App() {
             type="button"
             onClick={scrollToTop}
             aria-label={UI_COPY[lang].footer.backToTop}
-            className="fixed bottom-5 right-5 z-30 inline-flex items-center justify-center w-11 h-11 rounded-lg bg-slate-900 text-white border border-slate-700 shadow-lg hover:bg-sky-700 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
+            className="fixed bottom-4 left-4 sm:bottom-5 sm:left-5 z-30 inline-flex items-center justify-center w-11 h-11 rounded-lg bg-slate-900 text-white border border-slate-700 shadow-lg hover:bg-sky-700 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-500"
           >
             <ArrowUp className="w-4 h-4" />
           </button>
         )}
+
+        <InquiryChatWidget lang={lang} selectedScopeIds={selectedScopeIds} />
       </div>
     </MotionConfig>
   );

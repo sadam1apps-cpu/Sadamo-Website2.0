@@ -5,6 +5,7 @@ import serviceSolarImage from '../assets/images/service_solar_energy_17957951782
 import serviceSecurityImage from '../assets/images/service_security_cctv_1795795180700.jpg';
 import serviceCloudImage from '../assets/images/service_cloud_software_1795795481843.jpg';
 import serviceSupplyImage from '../assets/images/service_supply_logistics_1795795482939.jpg';
+import serviceDashcamGpsImage from '../assets/images/service_dashcam_gps_1795928095207.jpg';
 
 export type Language = 'en' | 'pt';
 
@@ -139,7 +140,7 @@ export const UI_COPY = {
       eyebrow: 'Our Services',
       headline: 'Practical Technology, Power & Supply Services',
       description:
-        'Five core services tailored to your project—from cabling and solar power to cloud software and equipment delivery.',
+        'Six core services tailored to your project—from cabling, solar power, and fleet GPS tracking to cloud software and supply.',
       swipeHint: 'Swipe or scroll',
       includeBtn: 'Include in Proposal',
       addedBtn: 'Added to Proposal',
@@ -293,7 +294,7 @@ export const UI_COPY = {
       eyebrow: 'Nossos Serviços',
       headline: 'Soluções Práticas em Tecnologia, Energia e Logística',
       description:
-        'Cinco áreas técnicas adaptadas ao seu projecto—da cablagem e energia solar ao software de gestão e entrega de materiais.',
+        'Seis áreas técnicas adaptadas ao seu projecto—da cablagem, energia solar e rastreamento GPS de frotas ao software e fornecimento.',
       swipeHint: 'Deslize para ver',
       includeBtn: 'Incluir na Proposta',
       addedBtn: 'Incluído na Proposta',
@@ -604,6 +605,20 @@ export function getServices(lang: Language): ServiceDivision[] {
         imageUrl: serviceSupplyImage,
         imageAlt: 'Armazém organizado com equipamentos de TI e EPIs',
       },
+      {
+        id: 'dashcam-gps-tracking',
+        index: '06.',
+        title: 'Soluções de Dashcam e Rastreamento GPS',
+        summary:
+          'Equipamos viaturas com câmaras dashcam HD e localizadores GPS em tempo real para acompanhar rotas, reforçar a segurança e proteger a frota.',
+        deliverables: [
+          'Instalação de dashcams duplas (estrada e cabine)',
+          'Rastreamento GPS ao vivo, histórico e cercas virtuais',
+          'Alertas de velocidade, controlo de rota e relatórios',
+        ],
+        imageUrl: serviceDashcamGpsImage,
+        imageAlt: 'Dashcam instalada em viatura comercial com sistema de rastreamento GPS',
+      },
     ];
   }
 
@@ -677,6 +692,20 @@ export function getServices(lang: Language): ServiceDivision[] {
       ],
       imageUrl: serviceSupplyImage,
       imageAlt: 'Organized IT equipment and safety gear warehouse',
+    },
+    {
+      id: 'dashcam-gps-tracking',
+      index: '06.',
+      title: 'Dashcam & GPS Tracking Solutions',
+      summary:
+        'We equip vehicles with HD dashcams and real-time GPS trackers to monitor routes, improve driver safety, and protect your fleet.',
+      deliverables: [
+        'Dual-lens road & cabin HD dashcam installation',
+        'Live GPS tracking, route history & geofencing',
+        'Speed alerts, trip logs & fleet reporting',
+      ],
+      imageUrl: serviceDashcamGpsImage,
+      imageAlt: 'Commercial vehicle dashcam and GPS fleet tracking installation',
     },
   ];
 }
@@ -756,6 +785,15 @@ export function getCatalogItems(lang: Language): CatalogItem[] {
         summary: 'Fibra OTDR, energia solar e CCTV 24/7.',
         leadTime: '1–3 sem',
       },
+      {
+        id: 'sol-gps-fleet',
+        code: 'Frota e GPS',
+        name: 'Kit Dashcam e Localizador GPS para Viaturas',
+        category: 'infrastructure',
+        categoryLabel: 'Infraestrutura',
+        summary: 'Dashcam HD, localizador GPS oculto, alertas e painel de frota.',
+        leadTime: '2–5 dias',
+      },
     ];
   }
 
@@ -831,6 +869,15 @@ export function getCatalogItems(lang: Language): CatalogItem[] {
       categoryLabel: 'Infrastructure',
       summary: 'OTDR fiber cabling, solar backup & 24/7 CCTV.',
       leadTime: '1–3 wks',
+    },
+    {
+      id: 'sol-gps-fleet',
+      code: 'Fleet & GPS',
+      name: 'Vehicle Dashcam & Live GPS Tracking Kit',
+      category: 'infrastructure',
+      categoryLabel: 'Infrastructure',
+      summary: 'HD dashcam, hardwired GPS tracker, alerts & fleet dashboard.',
+      leadTime: '2–5 days',
     },
   ];
 }
