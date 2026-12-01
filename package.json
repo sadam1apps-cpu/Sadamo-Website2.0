@@ -6,9 +6,11 @@
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
     "build": "vite build",
+    "postbuild": "echo stech-global.com > dist/CNAME",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "deploy": "npm run build && git add -f dist && git commit -m \"Deploy: build output\" && git branch -D gh-pages & git subtree split --prefix dist -b gh-pages && git push origin gh-pages --force"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
