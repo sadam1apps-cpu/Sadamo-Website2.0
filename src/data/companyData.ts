@@ -89,8 +89,8 @@ export const COMPANY_INFO = {
   licenseNo: '6768/02/01/PS/2024',
   registrationDate: '03/10/2025',
   address: {
-    en: 'Chuíba - Expansão Neighborhood, City of Pemba',
-    pt: 'Bairro de Chuíba - Expansão, Cidade de Pemba',
+    en: 'Avenida Marginal, Prédio Flávio SOS, City of Pemba',
+    pt: 'Avenida Marginal, Prédio Flávio SOS, Cidade de Pemba',
   },
   province: 'Cabo Delgado, Mozambique',
   provincePt: 'Cabo Delgado, Moçambique',
@@ -422,7 +422,7 @@ export function getRegistrationData(lang: Language): RegistrationRecord[] {
       {label: 'NUIT', value: '401847405'},
       {label: 'NUEL', value: '105057767'},
       {label: 'Licença / Alvará N.º', value: '6768/02/01/PS/2024'},
-      {label: 'Endereço', value: 'Bairro de Chuíba - Expansão, Cidade de Pemba'},
+      {label: 'Endereço', value: 'Avenida Marginal, Prédio Flávio SOS, Cidade de Pemba'},
     ];
   }
   return [
@@ -430,7 +430,7 @@ export function getRegistrationData(lang: Language): RegistrationRecord[] {
     {label: 'NUIT (Tax ID)', value: '401847405'},
     {label: 'NUEL (Business License)', value: '105057767'},
     {label: 'License No.', value: '6768/02/01/PS/2024'},
-    {label: 'Address', value: 'Chuíba - Expansão Neighborhood, City of Pemba'},
+    {label: 'Address', value: 'Avenida Marginal, Prédio Flávio SOS, City of Pemba'},
   ];
 }
 
